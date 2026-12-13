@@ -1,0 +1,430 @@
+{
+  "categories": [
+    { "id": "geography", "name": "Geography", "emoji": "🌍", "color": "#2f80ed" },
+    { "id": "culture",   "name": "Culture",   "emoji": "🎭", "color": "#e2557b" },
+    { "id": "film",      "name": "Film & TV", "emoji": "🎬", "color": "#9b51e0" },
+    { "id": "science",   "name": "Science",   "emoji": "🔬", "color": "#27ae60" },
+    { "id": "sports",    "name": "Sports",    "emoji": "⚽", "color": "#f2994a" },
+    { "id": "food",      "name": "Food",      "emoji": "🌮", "color": "#eb5757" },
+    { "id": "history",   "name": "History",   "emoji": "🏛️", "color": "#a0785a" },
+    { "id": "life",      "name": "Life",      "emoji": "🎲", "color": "#00a8a8" }
+  ],
+  "questions": [
+    {
+      "id": "geo-africa", "category": "geography", "prompt": "Name a country in Africa",
+      "answers": {
+        "easy": ["Egypt", "Nigeria", "South Africa", "Kenya", "Morocco"],
+        "mid": ["Ethiopia", "Ghana", "Algeria", "Tunisia", "Libya", "Sudan", "Somalia", "Madagascar", "Republic of the Congo|Congo|Congo-Brazzaville", "Democratic Republic of the Congo|DRC|DR Congo|Congo-Kinshasa|Zaire", "Tanzania", "Uganda", "Zimbabwe", "Rwanda", "Senegal", "Cameroon"],
+        "good": ["Angola", "Mozambique", "Zambia", "Namibia", "Botswana", "Mali", "Niger", "Ivory Coast|Côte d'Ivoire|Cote d Ivoire", "Chad", "Liberia", "Sierra Leone", "Malawi", "Eritrea", "Mauritania", "Burkina Faso", "Gabon", "South Sudan", "Guinea", "Togo", "Benin"],
+        "wonderful": ["Lesotho", "Eswatini|Swaziland", "Djibouti", "Gambia|The Gambia", "Guinea-Bissau", "Equatorial Guinea", "Central African Republic|CAR", "Burundi", "Mauritius", "Cape Verde|Cabo Verde", "Seychelles"],
+        "genius": ["Comoros", "São Tomé and Príncipe|Sao Tome and Principe|Sao Tome"]
+      }
+    },
+    {
+      "id": "geo-us-states", "category": "geography", "prompt": "Name a US state",
+      "answers": {
+        "easy": ["California", "Texas", "Florida", "New York"],
+        "mid": ["Washington", "Illinois", "Nevada", "Arizona", "Hawaii", "Alaska", "Colorado", "Georgia", "Ohio", "Michigan", "Massachusetts", "New Jersey", "Oregon", "Pennsylvania", "Utah", "Virginia", "North Carolina", "Louisiana", "Tennessee"],
+        "good": ["South Carolina", "Alabama", "Mississippi", "Kentucky", "Minnesota", "Wisconsin", "Indiana", "Missouri", "Oklahoma", "Kansas", "New Mexico", "Idaho", "Montana", "Maryland", "Connecticut", "Maine", "Arkansas", "Iowa"],
+        "wonderful": ["Nebraska", "North Dakota", "South Dakota", "Wyoming", "West Virginia", "Vermont", "New Hampshire", "Rhode Island"],
+        "genius": ["Delaware"]
+      }
+    },
+    {
+      "id": "geo-mx-states", "category": "geography", "prompt": "Name a Mexican state",
+      "answers": {
+        "easy": ["Jalisco", "Mexico City|CDMX|Ciudad de México|Distrito Federal|DF", "Nuevo León", "Quintana Roo", "Baja California|Baja"],
+        "mid": ["Oaxaca", "Chihuahua", "Sonora", "Yucatán", "Guanajuato", "Veracruz", "Puebla", "Sinaloa", "Chiapas", "Estado de México|State of Mexico|Edomex|Mexico State", "Michoacán", "Guerrero", "Baja California Sur", "Querétaro"],
+        "good": ["Coahuila", "Tamaulipas", "Nayarit", "Aguascalientes", "San Luis Potosí", "Durango", "Zacatecas", "Hidalgo"],
+        "wonderful": ["Morelos", "Campeche", "Tabasco"],
+        "genius": ["Colima", "Tlaxcala"]
+      }
+    },
+    {
+      "id": "geo-south-america", "category": "geography", "prompt": "Name a country in South America",
+      "answers": {
+        "easy": ["Brazil", "Argentina", "Colombia"],
+        "mid": ["Chile", "Peru", "Venezuela"],
+        "good": ["Ecuador", "Bolivia", "Uruguay", "Paraguay"],
+        "wonderful": ["Guyana"],
+        "genius": ["Suriname"]
+      }
+    },
+    {
+      "id": "geo-euro-capitals", "category": "geography", "prompt": "Name a European capital city",
+      "answers": {
+        "easy": ["Paris", "London", "Rome", "Madrid", "Berlin"],
+        "mid": ["Lisbon", "Amsterdam", "Athens", "Vienna", "Dublin", "Moscow", "Brussels", "Prague", "Stockholm", "Oslo", "Copenhagen", "Warsaw", "Budapest", "Helsinki"],
+        "good": ["Bern", "Kyiv|Kiev", "Bucharest", "Belgrade", "Reykjavik", "Zagreb", "Sofia", "Monaco", "Luxembourg|Luxembourg City", "Vatican City|Vatican", "Edinburgh", "Ankara", "Minsk", "Tallinn", "Riga", "Vilnius", "Bratislava", "Ljubljana"],
+        "wonderful": ["Tirana", "Sarajevo", "Skopje", "Podgorica", "Chișinău|Chisinau", "Valletta", "Nicosia", "Andorra la Vella", "San Marino", "Vaduz", "Tbilisi", "Yerevan", "Baku", "Cardiff", "Belfast"],
+        "genius": ["Pristina|Prishtina", "Astana|Nur-Sultan"]
+      }
+    },
+
+    {
+      "id": "cul-zodiac", "category": "culture", "prompt": "Name a zodiac sign",
+      "answers": {
+        "easy": ["Aries", "Leo", "Scorpio"],
+        "mid": ["Gemini", "Taurus", "Virgo", "Libra", "Cancer"],
+        "good": ["Sagittarius", "Capricorn", "Pisces"],
+        "wonderful": ["Aquarius"],
+        "genius": ["Ophiuchus"]
+      }
+    },
+    {
+      "id": "cul-chinese-zodiac", "category": "culture", "prompt": "Name an animal of the Chinese zodiac",
+      "answers": {
+        "easy": ["Dragon", "Tiger", "Rat|Mouse"],
+        "mid": ["Snake", "Horse", "Monkey", "Dog", "Rabbit|Hare"],
+        "good": ["Ox|Cow|Bull|Buffalo", "Pig|Boar", "Rooster|Chicken|Hen"],
+        "wonderful": ["Goat|Sheep|Ram"],
+        "genius": []
+      }
+    },
+    {
+      "id": "cul-shakespeare", "category": "culture", "prompt": "Name a play by Shakespeare",
+      "answers": {
+        "easy": ["Romeo and Juliet|Romeo & Juliet", "Hamlet", "Macbeth"],
+        "mid": ["Othello", "King Lear", "A Midsummer Night's Dream|Midsummer Night's Dream", "Julius Caesar", "The Tempest"],
+        "good": ["Much Ado About Nothing", "Twelfth Night", "The Merchant of Venice", "The Taming of the Shrew", "As You Like It", "Richard III|Richard 3", "Antony and Cleopatra"],
+        "wonderful": ["Henry V|Henry 5", "Henry IV Part 1|Henry IV|Henry 4", "Henry IV Part 2", "Richard II|Richard 2", "King John", "Henry VIII|Henry 8", "Henry VI Part 1|Henry VI|Henry 6", "Henry VI Part 2", "Henry VI Part 3", "Coriolanus", "Titus Andronicus", "The Winter's Tale", "Measure for Measure", "The Comedy of Errors", "All's Well That Ends Well", "The Merry Wives of Windsor"],
+        "genius": ["Timon of Athens", "Troilus and Cressida", "Cymbeline", "Pericles|Pericles Prince of Tyre", "Love's Labour's Lost|Love's Labor's Lost", "The Two Gentlemen of Verona", "The Two Noble Kinsmen", "Edward III"]
+      }
+    },
+    {
+      "id": "cul-greek-gods", "category": "culture", "prompt": "Name a Greek god or goddess",
+      "answers": {
+        "easy": ["Zeus", "Poseidon", "Hades", "Athena|Athene"],
+        "mid": ["Apollo", "Aphrodite", "Ares", "Hera", "Hermes", "Artemis", "Dionysus|Dionysos", "Hephaestus|Hephaistos"],
+        "good": ["Demeter", "Hestia", "Persephone", "Nike", "Eros", "Gaia|Gaea", "Cronus|Kronos", "Helios", "Pan", "Prometheus", "Atlas"],
+        "wonderful": ["Nemesis", "Hecate|Hekate", "Selene", "Eos", "Iris", "Hypnos", "Thanatos", "Uranus|Ouranos", "Rhea", "Asclepius|Asklepios", "Tyche", "Morpheus", "Hebe", "Eris", "Nyx", "Chaos", "Aeolus", "Boreas", "Zephyrus", "Triton", "Themis", "Mnemosyne", "Harmonia", "Hygieia", "Oceanus", "Hyperion", "Phobos"],
+        "genius": ["Ananke", "Erebus", "Pontus", "Nereus", "Proteus", "Phanes", "Aether", "Hemera", "Tartarus", "Momus", "Tethys", "Coeus", "Crius", "Iapetus", "Phoebe", "Theia", "Deimos"]
+      }
+    },
+    {
+      "id": "cul-wonders", "category": "culture", "prompt": "Name one of the Seven Wonders (ancient or new)",
+      "answers": {
+        "easy": ["Great Wall of China|Great Wall", "Taj Mahal", "Great Pyramid of Giza|Pyramids of Giza|Pyramid of Giza|Great Pyramid|Pyramids", "Colosseum|Roman Colosseum|Coliseum"],
+        "mid": ["Machu Picchu", "Chichén Itzá", "Christ the Redeemer|Cristo Redentor", "Petra"],
+        "good": ["Hanging Gardens of Babylon|Hanging Gardens", "Colossus of Rhodes"],
+        "wonderful": ["Lighthouse of Alexandria|Pharos of Alexandria|Pharos", "Statue of Zeus at Olympia|Statue of Zeus", "Temple of Artemis at Ephesus|Temple of Artemis"],
+        "genius": ["Mausoleum at Halicarnassus|Mausoleum of Halicarnassus|Mausoleum"]
+      }
+    },
+
+    {
+      "id": "film-pixar", "category": "film", "prompt": "Name a Pixar movie",
+      "answers": {
+        "easy": ["Toy Story", "Finding Nemo", "Cars", "Up", "Coco", "Inside Out"],
+        "mid": ["Monsters Inc", "The Incredibles", "Ratatouille", "WALL-E", "Toy Story 2|Toy Story Two", "Toy Story 3|Toy Story Three", "Toy Story 4|Toy Story Four", "Finding Dory", "Brave", "Soul", "Luca", "Inside Out 2", "Monsters University"],
+        "good": ["A Bug's Life", "Cars 2", "Cars 3", "Incredibles 2|The Incredibles 2", "Turning Red", "Elemental", "Onward", "Toy Story 5"],
+        "wonderful": ["Lightyear", "The Good Dinosaur", "Elio"],
+        "genius": ["Hoppers"]
+      }
+    },
+    {
+      "id": "film-best-picture", "category": "film", "prompt": "Name a movie that won Best Picture at an Oscars ceremony from 2000 to 2025",
+      "answers": {
+        "easy": ["Oppenheimer", "Parasite", "Everything Everywhere All at Once|EEAAO"],
+        "mid": ["Gladiator", "The Lord of the Rings: The Return of the King|Return of the King|LOTR Return of the King", "The Departed", "Slumdog Millionaire", "Moonlight", "CODA", "Green Book", "The Shape of Water", "Anora", "No Country for Old Men"],
+        "good": ["A Beautiful Mind", "Chicago", "Million Dollar Baby", "Argo", "12 Years a Slave|Twelve Years a Slave", "Birdman", "Spotlight", "The King's Speech", "Nomadland", "American Beauty"],
+        "wonderful": ["The Hurt Locker", "The Artist"],
+        "genius": ["Crash"]
+      }
+    },
+    {
+      "id": "film-ghibli", "category": "film", "prompt": "Name a Studio Ghibli movie",
+      "answers": {
+        "easy": ["Spirited Away", "My Neighbor Totoro|Totoro", "Howl's Moving Castle"],
+        "mid": ["Princess Mononoke", "Kiki's Delivery Service", "Ponyo|Ponyo on the Cliff by the Sea", "The Boy and the Heron", "Castle in the Sky|Laputa|Laputa Castle in the Sky", "Grave of the Fireflies"],
+        "good": ["Nausicaä of the Valley of the Wind|Nausicaa", "The Wind Rises", "Arrietty|The Secret World of Arrietty", "Porco Rosso", "Whisper of the Heart", "The Cat Returns"],
+        "wonderful": ["Pom Poko", "The Tale of the Princess Kaguya|Princess Kaguya", "When Marnie Was There", "From Up on Poppy Hill", "Tales from Earthsea", "Only Yesterday"],
+        "genius": ["Ocean Waves", "My Neighbors the Yamadas", "The Red Turtle", "Earwig and the Witch"]
+      }
+    },
+    {
+      "id": "film-princess", "category": "film", "prompt": "Name a Disney princess",
+      "answers": {
+        "easy": ["Cinderella", "Ariel", "Belle", "Jasmine"],
+        "mid": ["Snow White", "Aurora|Sleeping Beauty|Briar Rose", "Rapunzel", "Moana", "Mulan", "Tiana", "Pocahontas"],
+        "good": ["Merida", "Anna", "Elsa", "Raya"],
+        "wonderful": ["Kida", "Elena|Elena of Avalor", "Vanellope|Vanellope von Schweetz", "Sofia|Sofia the First"],
+        "genius": ["Eilonwy", "Leia|Princess Leia", "Melody", "Atta"]
+      }
+    },
+    {
+      "id": "film-bond", "category": "film", "prompt": "Name an actor who played James Bond",
+      "answers": {
+        "easy": ["Daniel Craig|Craig", "Sean Connery|Connery", "Pierce Brosnan|Brosnan"],
+        "mid": ["Roger Moore|Moore", "Timothy Dalton|Dalton"],
+        "good": ["George Lazenby|Lazenby"],
+        "wonderful": ["David Niven|Niven"],
+        "genius": ["Barry Nelson|Nelson"]
+      }
+    },
+
+    {
+      "id": "sci-elements", "category": "science", "prompt": "Name a chemical element",
+      "answers": {
+        "easy": ["Oxygen", "Hydrogen", "Carbon", "Gold", "Iron", "Helium", "Nitrogen"],
+        "mid": ["Silver", "Copper", "Sodium", "Calcium", "Potassium", "Lithium", "Neon", "Chlorine", "Uranium", "Aluminum|Aluminium", "Mercury", "Lead", "Zinc", "Platinum", "Sulfur|Sulphur", "Magnesium", "Plutonium", "Silicon", "Tin", "Fluorine"],
+        "good": ["Argon", "Iodine", "Phosphorus", "Nickel", "Titanium", "Cobalt", "Radium", "Radon", "Boron", "Chromium", "Tungsten", "Krypton", "Xenon", "Beryllium", "Manganese", "Bromine", "Arsenic", "Cesium|Caesium", "Barium", "Polonium", "Bismuth", "Strontium"],
+        "wonderful": ["Scandium", "Vanadium", "Gallium", "Germanium", "Selenium", "Rubidium", "Zirconium", "Niobium", "Molybdenum", "Technetium", "Ruthenium", "Rhodium", "Palladium", "Cadmium", "Indium", "Antimony", "Tellurium", "Lanthanum", "Cerium", "Neodymium", "Europium", "Gadolinium", "Hafnium", "Tantalum", "Rhenium", "Osmium", "Iridium", "Thallium", "Francium", "Actinium", "Thorium", "Americium", "Curium", "Einsteinium", "Fermium", "Nobelium", "Astatine", "Oganesson", "Tennessine", "Nihonium", "Moscovium"],
+        "genius": ["Praseodymium", "Promethium", "Samarium", "Terbium", "Dysprosium", "Holmium", "Erbium", "Thulium", "Ytterbium", "Lutetium", "Yttrium", "Protactinium", "Neptunium", "Berkelium", "Californium", "Mendelevium", "Lawrencium", "Rutherfordium", "Dubnium", "Seaborgium", "Bohrium", "Hassium", "Meitnerium", "Darmstadtium", "Roentgenium", "Copernicium", "Flerovium", "Livermorium"]
+      }
+    },
+    {
+      "id": "sci-planets", "category": "science", "prompt": "Name a planet or dwarf planet in our solar system",
+      "ignoreWords": ["planet", "dwarf"],
+      "answers": {
+        "easy": ["Earth", "Mars", "Jupiter"],
+        "mid": ["Saturn", "Venus", "Mercury", "Neptune", "Uranus", "Pluto"],
+        "good": ["Ceres", "Eris"],
+        "wonderful": ["Haumea", "Makemake"],
+        "genius": ["Sedna", "Quaoar", "Gonggong", "Orcus"]
+      }
+    },
+    {
+      "id": "sci-bones", "category": "science", "prompt": "Name a bone in the human body",
+      "ignoreWords": ["bone", "bones"],
+      "answers": {
+        "easy": ["Femur", "Skull|Cranium", "Ribs|Rib", "Spine|Backbone|Vertebral column|Spinal column", "Pelvis|Hip"],
+        "mid": ["Tibia", "Fibula", "Humerus", "Radius", "Ulna", "Patella|Kneecap", "Clavicle|Collarbone", "Scapula|Shoulder blade", "Sternum|Breastbone", "Mandible|Jaw|Jawbone", "Vertebra|Vertebrae", "Coccyx|Tailbone", "Phalanges|Phalanx|Finger"],
+        "good": ["Sacrum", "Carpals|Carpal", "Metacarpals|Metacarpal", "Tarsals|Tarsal", "Metatarsals|Metatarsal", "Maxilla", "Ilium", "Calcaneus|Heel", "Stapes|Stirrup", "Hyoid", "Atlas", "Zygomatic|Cheekbone|Cheek"],
+        "wonderful": ["Incus|Anvil", "Malleus|Hammer", "Talus|Ankle", "Axis", "Ischium", "Pubis|Pubic", "Frontal", "Parietal", "Temporal", "Occipital", "Nasal", "Scaphoid", "Navicular", "Cuboid"],
+        "genius": ["Sphenoid", "Ethmoid", "Lacrimal", "Palatine", "Vomer", "Lunate", "Triquetrum", "Pisiform", "Trapezium", "Trapezoid", "Capitate", "Hamate", "Cuneiform|Cuneiforms", "Inferior nasal concha|Nasal concha", "Sesamoid"]
+      }
+    },
+    {
+      "id": "sci-si-units", "category": "science", "prompt": "Name an SI unit (base or named derived unit)",
+      "ignoreWords": ["unit"],
+      "answers": {
+        "easy": ["Meter|Metre", "Kilogram", "Second"],
+        "mid": ["Newton", "Joule", "Watt", "Volt", "Ampere|Amp", "Kelvin", "Degree Celsius|Celsius"],
+        "good": ["Mole", "Hertz", "Pascal", "Ohm", "Coulomb", "Candela"],
+        "wonderful": ["Tesla", "Farad", "Henry", "Weber", "Siemens", "Lumen", "Lux", "Becquerel", "Gray", "Sievert", "Radian"],
+        "genius": ["Katal", "Steradian"]
+      }
+    },
+    {
+      "id": "sci-cell", "category": "science", "prompt": "Name a part of a cell",
+      "answers": {
+        "easy": ["Nucleus", "Mitochondria|Mitochondrion", "Cell membrane|Plasma membrane|Membrane"],
+        "mid": ["Ribosome|Ribosomes", "Chloroplast|Chloroplasts", "Cytoplasm", "Cell wall", "Vacuole", "Golgi apparatus|Golgi|Golgi body|Golgi complex"],
+        "good": ["Endoplasmic reticulum|ER", "Rough endoplasmic reticulum|Rough ER", "Smooth endoplasmic reticulum|Smooth ER", "Lysosome|Lysosomes", "Nucleolus", "Cytoskeleton"],
+        "wonderful": ["Centriole|Centrioles", "Centrosome", "Peroxisome", "Vesicle", "Flagellum|Flagella", "Cilia|Cilium", "Nuclear envelope|Nuclear membrane", "Chromatin", "Cytosol", "Microtubules|Microtubule"],
+        "genius": ["Plastid", "Nuclear pore", "Microfilaments|Microfilament|Actin filaments", "Intermediate filaments", "Amyloplast", "Chromoplast", "Proteasome", "Glyoxysome", "Contractile vacuole", "Pili|Pilus", "Plasmid", "Nucleoid", "Capsule"]
+      }
+    },
+
+    {
+      "id": "sp-olympic", "category": "sports", "prompt": "Name a Summer Olympic sport (current or past)",
+      "answers": {
+        "easy": ["Swimming", "Athletics|Track and field|Track", "Gymnastics", "Basketball", "Soccer|Football"],
+        "mid": ["Tennis", "Volleyball", "Boxing", "Cycling", "Diving", "Wrestling", "Rowing", "Fencing", "Judo", "Archery", "Weightlifting", "Golf", "Skateboarding", "Surfing", "Beach volleyball", "Rugby|Rugby sevens", "Water polo", "Table tennis|Ping pong", "Badminton", "Baseball", "Softball", "Handball", "Field hockey|Hockey"],
+        "good": ["Taekwondo", "Karate", "Equestrian|Horse riding|Show jumping|Dressage", "Sailing", "Canoeing|Kayaking|Canoe", "Triathlon", "Sport climbing|Climbing|Rock climbing", "Shooting", "Breaking|Breakdancing", "Artistic swimming|Synchronized swimming", "Trampoline", "BMX", "Mountain biking"],
+        "wonderful": ["Modern pentathlon|Pentathlon", "Rhythmic gymnastics", "Marathon swimming|Open water swimming", "Lacrosse", "Cricket", "Flag football", "Squash", "Polo"],
+        "genius": ["Tug of war", "Croquet", "Basque pelota|Pelota", "Jeu de paume", "Rackets", "Motorboating|Powerboating", "Roque", "Live pigeon shooting|Pigeon shooting"]
+      }
+    },
+    {
+      "id": "sp-nba", "category": "sports", "prompt": "Name an NBA team",
+      "answers": {
+        "easy": ["Lakers|Los Angeles Lakers|LA Lakers", "Bulls|Chicago Bulls", "Celtics|Boston Celtics", "Warriors|Golden State Warriors|Golden State", "Heat|Miami Heat"],
+        "mid": ["Knicks|New York Knicks", "Spurs|San Antonio Spurs", "Cavaliers|Cavs|Cleveland Cavaliers", "Mavericks|Mavs|Dallas Mavericks", "Rockets|Houston Rockets", "Nets|Brooklyn Nets", "Bucks|Milwaukee Bucks", "76ers|Sixers|Philadelphia 76ers", "Suns|Phoenix Suns", "Clippers|LA Clippers|Los Angeles Clippers", "Nuggets|Denver Nuggets", "Thunder|OKC|Oklahoma City Thunder"],
+        "good": ["Raptors|Toronto Raptors", "Jazz|Utah Jazz", "Trail Blazers|Blazers|Portland Trail Blazers", "Timberwolves|Wolves|Minnesota Timberwolves", "Pistons|Detroit Pistons", "Hawks|Atlanta Hawks", "Grizzlies|Memphis Grizzlies", "Kings|Sacramento Kings", "Magic|Orlando Magic", "Pacers|Indiana Pacers", "Pelicans|New Orleans Pelicans"],
+        "wonderful": ["Hornets|Charlotte Hornets", "Wizards|Washington Wizards"],
+        "genius": ["SuperSonics|Sonics|Seattle SuperSonics", "Bobcats|Charlotte Bobcats", "Bullets|Washington Bullets"]
+      }
+    },
+    {
+      "id": "sp-wc-hosts", "category": "sports", "prompt": "Name a country that has hosted the men's FIFA World Cup",
+      "answers": {
+        "easy": ["Brazil", "Qatar", "Russia", "United States|USA|US|America"],
+        "mid": ["Mexico", "Germany|West Germany", "France", "Spain", "Italy", "Argentina", "South Africa", "England|UK|United Kingdom", "Canada"],
+        "good": ["Japan", "South Korea|Korea", "Uruguay"],
+        "wonderful": ["Chile", "Sweden", "Switzerland"],
+        "genius": []
+      }
+    },
+    {
+      "id": "sp-nfl", "category": "sports", "prompt": "Name an NFL team",
+      "answers": {
+        "easy": ["Cowboys|Dallas Cowboys", "Patriots|New England Patriots|Pats", "Chiefs|Kansas City Chiefs", "Packers|Green Bay Packers", "Eagles|Philadelphia Eagles"],
+        "mid": ["Steelers|Pittsburgh Steelers", "49ers|Niners|San Francisco 49ers", "Giants|New York Giants", "Jets|New York Jets", "Bears|Chicago Bears", "Broncos|Denver Broncos", "Raiders|Las Vegas Raiders|Oakland Raiders", "Dolphins|Miami Dolphins", "Seahawks|Seattle Seahawks", "Ravens|Baltimore Ravens", "Bills|Buffalo Bills", "Rams|Los Angeles Rams|LA Rams", "Chargers|Los Angeles Chargers|LA Chargers", "Buccaneers|Bucs|Tampa Bay Buccaneers", "Lions|Detroit Lions", "Vikings|Minnesota Vikings", "Saints|New Orleans Saints", "Bengals|Cincinnati Bengals"],
+        "good": ["Falcons|Atlanta Falcons", "Panthers|Carolina Panthers", "Colts|Indianapolis Colts", "Browns|Cleveland Browns", "Cardinals|Arizona Cardinals", "Commanders|Washington Commanders|Washington Football Team"],
+        "wonderful": ["Texans|Houston Texans", "Titans|Tennessee Titans", "Jaguars|Jags|Jacksonville Jaguars"],
+        "genius": []
+      }
+    },
+    {
+      "id": "sp-ligamx", "category": "sports", "prompt": "Name a Liga MX club (current or past)",
+      "answers": {
+        "easy": ["América|Club América|Águilas", "Chivas|Guadalajara|CD Guadalajara", "Cruz Azul", "Pumas|Pumas UNAM|UNAM", "Tigres|Tigres UANL"],
+        "mid": ["Monterrey|Rayados", "Toluca", "Santos Laguna|Santos", "León|Club León", "Pachuca|Tuzos", "Atlas"],
+        "good": ["Puebla", "Querétaro|Gallos Blancos", "Necaxa", "Tijuana|Xolos", "FC Juárez|Juárez|Bravos", "Mazatlán|Mazatlán FC", "Atlético San Luis|San Luis", "Atlante"],
+        "wonderful": ["Veracruz|Tiburones Rojos", "Morelia|Monarcas|Monarcas Morelia|Atlético Morelia", "Jaguares de Chiapas|Jaguares|Chiapas", "Dorados|Dorados de Sinaloa", "Lobos BUAP|Lobos", "Tecos|Estudiantes Tecos", "Indios|Indios de Ciudad Juárez"],
+        "genius": ["Irapuato", "Celaya", "Tampico Madero", "Toros Neza|Neza", "Zacatepec", "Leones Negros|Leones Negros UdeG", "Unión de Curtidores|Curtidores", "Atlético Español"]
+      }
+    },
+
+    {
+      "id": "food-pasta", "category": "food", "prompt": "Name a pasta shape",
+      "ignoreWords": ["pasta"],
+      "answers": {
+        "easy": ["Spaghetti", "Penne", "Macaroni|Mac", "Lasagna|Lasagne", "Fettuccine|Fettucine|Fettucini"],
+        "mid": ["Ravioli", "Linguine", "Rigatoni", "Fusilli", "Farfalle|Bow tie|Bowtie|Bow ties", "Tortellini", "Rotini", "Angel hair|Capellini", "Orzo", "Ziti", "Gnocchi"],
+        "good": ["Tagliatelle", "Pappardelle", "Shells|Conchiglie", "Cannelloni", "Manicotti", "Orecchiette", "Bucatini", "Vermicelli", "Gemelli", "Ditalini", "Cavatappi", "Elbows|Elbow", "Fideo|Fideos"],
+        "wonderful": ["Paccheri", "Cavatelli", "Radiatori", "Campanelle", "Casarecce", "Tortiglioni", "Mafalde|Mafaldine", "Agnolotti", "Stelline", "Anelli", "Strozzapreti", "Trofie", "Pastina", "Acini di pepe", "Rotelle|Wagon wheels|Ruote"],
+        "genius": ["Lumache", "Garganelli", "Mezzelune", "Cappelletti", "Fregola|Fregula", "Corzetti", "Pici", "Busiate", "Lorighittas", "Sagne", "Malloreddus", "Gramigna", "Calamarata", "Lanterne", "Creste di gallo"]
+      }
+    },
+    {
+      "id": "food-fruit", "category": "food", "prompt": "Name a fruit",
+      "ignoreWords": ["fruit"],
+      "answers": {
+        "easy": ["Apple", "Banana", "Orange", "Strawberry", "Grape", "Watermelon"],
+        "mid": ["Mango", "Pineapple", "Peach", "Pear", "Cherry", "Lemon", "Kiwi", "Blueberry", "Raspberry", "Lime", "Melon|Cantaloupe", "Coconut", "Papaya", "Plum", "Avocado", "Tomato", "Grapefruit", "Blackberry", "Pomegranate", "Apricot"],
+        "good": ["Fig", "Guava", "Passion fruit|Maracuyá", "Dragon fruit|Pitaya|Pitahaya", "Lychee|Litchi", "Nectarine", "Tangerine|Mandarin|Clementine", "Cranberry", "Date", "Persimmon", "Honeydew", "Starfruit|Star fruit|Carambola", "Jackfruit", "Durian", "Mamey|Mamey sapote", "Tamarind|Tamarindo", "Soursop|Guanábana", "Cherimoya|Chirimoya", "Plantain", "Quince|Membrillo", "Kumquat", "Olive", "Rambutan", "Prickly pear|Tuna"],
+        "wonderful": ["Mangosteen", "Lingonberry", "Gooseberry", "Elderberry", "Boysenberry", "Mulberry", "Loquat|Níspero", "Feijoa", "Longan", "Salak|Snake fruit", "Ugli fruit", "Yuzu", "Pomelo", "Jabuticaba", "Acerola", "Açaí", "Huckleberry", "Cloudberry", "Physalis|Ground cherry|Cape gooseberry", "Sapodilla|Chicozapote|Zapote|Black sapote", "Nance", "Jocote", "Pitanga|Surinam cherry", "Medlar", "Marula", "Breadfruit"],
+        "genius": ["Cupuaçu", "Salmonberry", "Miracle fruit|Miracle berry", "Bael", "Santol", "Langsat", "Mamoncillo|Spanish lime|Guaya", "Ackee", "Cempedak", "Kiwano|Horned melon", "Buddha's hand", "Finger lime", "Pawpaw", "Bilberry", "Marang", "Atemoya", "Ilama", "Canistel"]
+      }
+    },
+    {
+      "id": "food-cheese", "category": "food", "prompt": "Name a type of cheese",
+      "ignoreWords": ["cheese", "queso"],
+      "answers": {
+        "easy": ["Cheddar", "Mozzarella", "Parmesan|Parmigiano Reggiano|Parmigiano", "Swiss", "American"],
+        "mid": ["Brie", "Gouda", "Feta", "Blue|Bleu", "Provolone", "Monterey Jack|Jack|Pepper Jack", "Cream cheese|Cream", "Ricotta", "Camembert", "Gruyère", "Colby", "Cottage", "Muenster|Munster", "Oaxaca|Quesillo", "Manchego", "Halloumi"],
+        "good": ["Gorgonzola", "Roquefort", "Stilton", "Emmental|Emmentaler", "Havarti", "Edam", "Mascarpone", "Pecorino|Pecorino Romano", "Romano", "Asiago", "Burrata", "Paneer", "Goat|Chèvre", "Queso fresco|Fresco", "Cotija", "Panela", "Chihuahua|Menonita", "Asadero", "String", "Fontina", "Jarlsberg"],
+        "wonderful": ["Taleggio", "Comté", "Raclette", "Reblochon", "Époisses", "Limburger", "Gjetost|Brunost", "Manouri", "Kefalotyri", "Leerdammer", "Tilsit", "Port Salut", "Boursin", "Wensleydale", "Red Leicester", "Double Gloucester", "Lancashire", "Caerphilly", "Cabrales", "Idiazabal", "Mahón", "Tetilla", "Grana Padano", "Scamorza", "Stracciatella", "Caciocavallo", "Requesón", "Añejo", "Cheshire", "Mimolette", "Pont-l'Évêque", "Neufchâtel", "Saint Agur", "Danish blue|Danablu", "Kasseri"],
+        "genius": ["Casu marzu", "Stinking Bishop", "Pule", "Bryndza", "Oscypek", "Sirene", "Kashkaval", "Torta del Casar", "Mont d'Or|Vacherin Mont d'Or", "Bleu d'Auvergne", "Cantal", "Salers", "Livarot", "Langres", "Abondance", "Beaufort", "Ossau-Iraty", "Morbier", "Tête de Moine", "Appenzeller", "Sbrinz"]
+      }
+    },
+    {
+      "id": "food-mexican", "category": "food", "prompt": "Name a Mexican dish or antojito",
+      "answers": {
+        "easy": ["Tacos|Taco", "Burrito|Burritos", "Quesadilla|Quesadillas", "Enchiladas|Enchilada", "Nachos", "Guacamole"],
+        "mid": ["Tamales|Tamal|Tamale", "Pozole", "Chilaquiles", "Mole", "Tostadas|Tostada", "Elote|Elotes", "Fajitas", "Sopes|Sope", "Flautas|Taquitos", "Tortas|Torta", "Gorditas|Gordita", "Chiles rellenos|Chile relleno", "Menudo|Pancita", "Birria", "Carnitas", "Huevos rancheros", "Ceviche", "Esquites", "Tlayudas|Tlayuda", "Pambazo|Pambazos", "Barbacoa", "Cochinita pibil", "Chalupas|Chalupa", "Churros|Churro"],
+        "good": ["Chiles en nogada|Chile en nogada", "Huaraches|Huarache", "Tacos al pastor|Al pastor|Pastor", "Sopa de tortilla|Tortilla soup", "Aguachile", "Molletes", "Enfrijoladas", "Entomatadas", "Tinga|Tinga de pollo", "Mixiotes|Mixiote", "Machaca", "Cabrito", "Frijoles charros", "Frijoles refritos|Refried beans", "Arroz a la mexicana|Mexican rice", "Picadillo", "Caldo de res", "Caldo de pollo", "Panuchos", "Salbutes", "Tortas ahogadas|Torta ahogada", "Discada", "Chicharrón", "Gringas|Gringa", "Tlacoyos|Tlacoyo", "Memelas", "Carne asada", "Arrachera", "Flan", "Tres leches|Pastel de tres leches", "Capirotada", "Champurrado", "Atole", "Pico de gallo"],
+        "wonderful": ["Pescado zarandeado|Zarandeado", "Sopa de lima", "Papadzules", "Queso fundido", "Huitlacoche|Cuitlacoche", "Escamoles", "Chapulines", "Mole de olla", "Chileatole", "Pipián", "Huauzontles|Huauzontle", "Cecina", "Sincronizadas|Sincronizada", "Molotes", "Garnachas", "Coctel de camarón", "Sopa de fideo", "Albóndigas", "Bistec a la mexicana", "Carne en su jugo", "Jericalla", "Calabaza en tacha", "Lonches", "Relleno negro", "Poc chuc", "Mucbipollo"],
+        "genius": ["Zacahuil", "Tikin xic|Tikin xik", "Chilpachole", "Tlatonile", "Ahuautle", "Chinicuiles|Gusanos de maguey", "Jumiles", "Uchepos", "Corundas", "Morisqueta", "Carne apache", "Pescado a la talla", "Tatemado", "Sopitos", "Chamorro"]
+      }
+    },
+    {
+      "id": "food-spices", "category": "food", "prompt": "Name a spice or herb",
+      "answers": {
+        "easy": ["Black pepper|Pepper", "Cinnamon", "Oregano", "Basil", "Garlic", "Paprika|Smoked paprika"],
+        "mid": ["Cumin", "Rosemary", "Thyme", "Parsley", "Cilantro|Coriander", "Ginger", "Nutmeg", "Turmeric", "Mint", "Chili powder|Chili|Chile|Chilli", "Bay leaf|Bay leaves|Laurel", "Dill", "Sage", "Cayenne|Cayenne pepper", "Vanilla", "Cloves|Clove", "Saffron", "Curry|Curry powder"],
+        "good": ["Cardamom", "Star anise", "Anise|Aniseed", "Fennel|Fennel seed", "Allspice", "Mustard seed|Mustard", "Chives", "Tarragon", "Marjoram", "Epazote", "Sesame|Sesame seeds", "Poppy seeds|Poppy seed", "Lemongrass", "Za'atar", "Garam masala", "Chipotle", "Achiote|Annatto", "Sumac", "Celery seed", "Juniper|Juniper berries", "Caraway", "Hoja santa|Hierba santa", "Horseradish"],
+        "wonderful": ["Fenugreek", "Asafoetida|Hing", "Galangal", "Mace", "Nigella|Black cumin|Kalonji", "Lovage", "Savory", "Chervil", "Borage", "Sorrel", "Ajwain|Carom", "Long pepper", "Pink peppercorn", "Sichuan pepper|Szechuan pepper", "Grains of paradise", "Makrut lime leaves|Kaffir lime leaves|Lime leaves", "Curry leaves", "Lemon balm", "Shiso|Perilla", "Mahlab|Mahleb", "Amchur|Amchoor|Mango powder", "Ras el hanout", "Herbes de Provence", "Five spice|Chinese five spice", "Culantro", "Pápalo", "Pipicha|Pepicha", "Hyssop", "Angelica"],
+        "genius": ["Grains of selim", "Cubeb|Cubeb pepper", "Mastic", "Wattleseed", "Black cardamom", "Anardana", "Kokum", "Tonka bean|Tonka", "Spikenard", "Licorice root|Liquorice root", "Orris root", "Filé|File powder|Sassafras", "Zedoary", "Kencur", "Rue", "Sweet woodruff|Woodruff", "Costmary", "Avocado leaf|Hoja de aguacate", "Chipilín"]
+      }
+    },
+
+    {
+      "id": "hist-us-presidents", "category": "history", "prompt": "Name a US president",
+      "answers": {
+        "easy": ["Abraham Lincoln|Lincoln", "George Washington|Washington", "Donald Trump|Trump", "Barack Obama|Obama", "Joe Biden|Biden"],
+        "mid": ["John F. Kennedy|JFK|Kennedy", "Thomas Jefferson|Jefferson", "Franklin D. Roosevelt|FDR|Franklin Roosevelt", "Theodore Roosevelt|Teddy Roosevelt|Roosevelt", "Ronald Reagan|Reagan", "George W. Bush|Bush|George Bush", "Bill Clinton|Clinton", "Richard Nixon|Nixon", "Jimmy Carter|Carter", "George H. W. Bush|Bush Sr|George HW Bush", "Dwight D. Eisenhower|Eisenhower|Ike", "Andrew Jackson|Jackson", "John Adams"],
+        "good": ["James Madison|Madison", "Harry S. Truman|Truman", "Ulysses S. Grant|Grant", "Lyndon B. Johnson|LBJ", "Gerald Ford|Ford", "Woodrow Wilson|Wilson", "James Monroe|Monroe", "John Quincy Adams", "Herbert Hoover|Hoover", "William McKinley|McKinley", "Andrew Johnson", "Calvin Coolidge|Coolidge", "William Howard Taft|Taft"],
+        "wonderful": ["James K. Polk|Polk", "Grover Cleveland|Cleveland", "Warren G. Harding|Harding", "Martin Van Buren|Van Buren", "William Henry Harrison", "Benjamin Harrison", "Zachary Taylor|Taylor", "John Tyler|Tyler", "Rutherford B. Hayes|Hayes", "James A. Garfield|Garfield", "Chester A. Arthur|Chester Arthur"],
+        "genius": ["Millard Fillmore|Fillmore", "Franklin Pierce|Pierce", "James Buchanan|Buchanan"]
+      }
+    },
+    {
+      "id": "hist-mx-presidents", "category": "history", "prompt": "Name a president of Mexico",
+      "answers": {
+        "easy": ["Andrés Manuel López Obrador|AMLO|López Obrador", "Claudia Sheinbaum|Sheinbaum", "Benito Juárez|Juárez", "Porfirio Díaz|Porfirio"],
+        "mid": ["Enrique Peña Nieto|Peña Nieto|EPN", "Felipe Calderón|Calderón", "Vicente Fox|Fox", "Lázaro Cárdenas|Cárdenas", "Francisco I. Madero|Francisco Madero|Madero", "Carlos Salinas de Gortari|Carlos Salinas|Salinas", "Antonio López de Santa Anna|Santa Anna"],
+        "good": ["Ernesto Zedillo|Zedillo", "Venustiano Carranza|Carranza", "Álvaro Obregón|Obregón", "Plutarco Elías Calles|Calles", "Guadalupe Victoria", "Gustavo Díaz Ordaz|Díaz Ordaz", "Luis Echeverría|Echeverría", "José López Portillo|López Portillo", "Miguel de la Madrid", "Victoriano Huerta|Huerta", "Vicente Guerrero"],
+        "wonderful": ["Miguel Alemán|Miguel Alemán Valdés", "Adolfo López Mateos|López Mateos", "Manuel Ávila Camacho|Ávila Camacho", "Adolfo Ruiz Cortines|Ruiz Cortines", "Sebastián Lerdo de Tejada|Lerdo de Tejada", "Emilio Portes Gil|Portes Gil", "Pascual Ortiz Rubio|Ortiz Rubio", "Abelardo L. Rodríguez|Abelardo Rodríguez", "Adolfo de la Huerta", "Francisco León de la Barra|León de la Barra", "Manuel González", "Ignacio Comonfort|Comonfort"],
+        "genius": ["Pedro Lascuráin|Lascuráin", "Eulalio Gutiérrez", "Roque González Garza", "Francisco Lagos Cházaro", "Anastasio Bustamante|Bustamante", "Valentín Gómez Farías|Gómez Farías", "José Joaquín de Herrera", "Mariano Arista|Arista", "Manuel Gómez Pedraza|Gómez Pedraza", "Juan Álvarez", "Mariano Paredes|Mariano Paredes y Arrillaga", "Félix Zuloaga|Zuloaga", "Miguel Miramón|Miramón", "Nicolás Bravo"]
+      }
+    },
+    {
+      "id": "hist-roman-emperors", "category": "history", "prompt": "Name a Roman emperor",
+      "answers": {
+        "easy": ["Augustus|Octavian|Caesar Augustus", "Nero", "Caligula"],
+        "mid": ["Marcus Aurelius", "Constantine|Constantine the Great|Constantine I", "Commodus", "Hadrian", "Trajan", "Tiberius", "Claudius"],
+        "good": ["Vespasian", "Titus", "Domitian", "Diocletian", "Justinian|Justinian I", "Septimius Severus|Severus", "Caracalla", "Elagabalus|Heliogabalus", "Nerva", "Antoninus Pius", "Galba", "Otho", "Vitellius", "Romulus Augustulus|Romulus Augustus"],
+        "wonderful": ["Theodosius|Theodosius I|Theodosius the Great", "Julian|Julian the Apostate", "Aurelian", "Valerian", "Gallienus", "Lucius Verus", "Pertinax", "Didius Julianus", "Geta", "Macrinus", "Severus Alexander|Alexander Severus", "Maximinus Thrax|Maximinus", "Decius|Trajan Decius", "Probus", "Maxentius", "Licinius", "Galerius", "Maximian", "Constantius|Constantius II|Constantius I|Constantius Chlorus", "Valentinian|Valentinian I", "Valens", "Gratian", "Honorius", "Arcadius", "Philip the Arab", "Constans"],
+        "genius": ["Pupienus", "Balbinus", "Gordian|Gordian I|Gordian II|Gordian III", "Trebonianus Gallus", "Aemilian|Aemilianus", "Claudius Gothicus|Claudius II", "Quintillus", "Tacitus", "Florian", "Carus", "Carinus", "Numerian", "Jovian", "Petronius Maximus", "Avitus", "Majorian", "Libius Severus", "Anthemius", "Olybrius", "Glycerius", "Julius Nepos", "Hostilian", "Volusianus", "Herennius Etruscus", "Flavius Severus|Severus II"]
+      }
+    },
+    {
+      "id": "hist-ussr", "category": "history", "prompt": "Name a country that was part of the Soviet Union",
+      "answers": {
+        "easy": ["Russia", "Ukraine"],
+        "mid": ["Belarus", "Kazakhstan", "Georgia", "Lithuania", "Latvia", "Estonia"],
+        "good": ["Armenia", "Azerbaijan", "Uzbekistan", "Moldova"],
+        "wonderful": ["Turkmenistan", "Tajikistan", "Kyrgyzstan|Kyrgyz Republic|Kirghizia"],
+        "genius": []
+      }
+    },
+    {
+      "id": "hist-ancient-civs", "category": "history", "prompt": "Name an ancient civilization",
+      "ignoreWords": ["ancient", "civilization", "empire", "dynasty", "kingdom", "of"],
+      "answers": {
+        "easy": ["Egyptians|Egypt|Egyptian", "Romans|Rome|Roman", "Greeks|Greece|Greek", "Maya|Mayans|Mayan", "Aztecs|Aztec|Mexica"],
+        "mid": ["Inca|Incas|Incan", "Mesopotamia|Mesopotamians", "Babylonians|Babylon|Babylonian", "Persians|Persia|Persian|Achaemenid", "Chinese|China", "Vikings|Norse", "Olmecs|Olmec", "Sumerians|Sumer|Sumerian"],
+        "good": ["Indus Valley|Harappan|Harappa", "Phoenicians|Phoenicia", "Assyrians|Assyria", "Carthage|Carthaginians", "Hittites", "Minoans|Minoan", "Mycenaeans|Mycenae|Mycenaean", "Etruscans", "Celts|Celtic", "Zapotecs|Zapotec", "Teotihuacan", "Toltecs|Toltec", "Akkadians|Akkad|Akkadian", "Nubians|Nubia|Kush", "Khmer|Angkor"],
+        "wonderful": ["Mixtecs|Mixtec", "Purépecha|Tarascans", "Moche", "Nazca|Nasca", "Chavín", "Tiwanaku|Tiahuanaco", "Wari|Huari", "Norte Chico|Caral|Caral-Supe", "Aksum|Axum|Aksumite", "Elamites|Elam", "Scythians", "Parthians|Parthia", "Sassanids|Sasanian|Sassanian", "Shang", "Zhou", "Han", "Qin", "Mauryan|Maurya", "Gupta", "Hebrews|Israelites", "Philistines", "Thracians", "Dacians", "Gauls", "Mississippians|Cahokia", "Ancestral Puebloans|Anasazi", "Hohokam", "Great Zimbabwe"],
+        "genius": ["Urartu", "Hurrians|Mitanni", "Kassites", "Amorites", "Lydians|Lydia", "Nabataeans|Nabateans", "Sabaeans|Saba|Sheba", "Garamantes", "Jōmon", "Yayoi", "Xia", "Sanxingdui", "Vinča", "Cucuteni-Trypillia|Trypillia", "Paracas", "Huastecs|Huastec|Teenek", "Totonacs|Totonac", "Teuchitlán|Guachimontones", "Capacha", "Chupícuaro", "Paquimé|Casas Grandes", "Dilmun", "Punt|Land of Punt", "Meroë", "Ugarit", "Ebla"]
+      }
+    },
+
+    {
+      "id": "life-dogs", "category": "life", "prompt": "Name a dog breed",
+      "ignoreWords": ["dog"],
+      "answers": {
+        "easy": ["Labrador|Labrador Retriever|Lab", "Golden Retriever|Golden", "German Shepherd", "Chihuahua", "Poodle", "Bulldog"],
+        "mid": ["Husky|Siberian Husky", "Beagle", "Pug", "Dachshund|Wiener|Sausage", "Rottweiler", "Boxer", "Pit bull|Pitbull|American Pit Bull Terrier", "Border Collie", "Yorkshire Terrier|Yorkie", "Shih Tzu", "Doberman|Dobermann|Doberman Pinscher", "Great Dane", "Corgi|Pembroke Welsh Corgi|Welsh Corgi", "French Bulldog|Frenchie", "Pomeranian", "Maltese", "Schnauzer|Miniature Schnauzer", "Dalmatian", "Chow Chow|Chow", "Shiba Inu|Shiba", "Cocker Spaniel", "Saint Bernard|St Bernard", "Bernese Mountain|Bernese", "Australian Shepherd|Aussie", "Greyhound", "Akita"],
+        "good": ["Samoyed", "Bloodhound", "Basset Hound", "Bichon Frise|Bichon", "Cavalier King Charles Spaniel|Cavalier", "Jack Russell Terrier|Jack Russell", "Shar Pei", "Weimaraner", "Whippet", "Newfoundland", "Mastiff", "Bull Terrier", "Collie|Rough Collie", "Afghan Hound", "Alaskan Malamute|Malamute", "Cane Corso", "Belgian Malinois|Malinois", "Vizsla", "Boston Terrier", "Papillon", "Pekingese", "Lhasa Apso", "Shetland Sheepdog|Sheltie", "Irish Wolfhound", "Xoloitzcuintli|Xolo|Mexican hairless", "Labradoodle", "Goldendoodle", "Cockapoo", "Basenji", "Great Pyrenees", "Scottish Terrier|Scottie", "West Highland Terrier|Westie", "Staffordshire Bull Terrier|Staffy|American Staffordshire Terrier", "Rhodesian Ridgeback", "Havanese", "Miniature Pinscher|Min Pin", "German Shorthaired Pointer|Pointer", "Springer Spaniel|English Springer Spaniel", "Irish Setter|Setter", "Chinese Crested", "Italian Greyhound", "Bullmastiff", "Dogo Argentino", "Airedale|Airedale Terrier", "Australian Cattle|Blue Heeler|Heeler"],
+        "wonderful": ["Saluki", "Borzoi", "Komondor", "Puli", "Leonberger", "Keeshond", "Tibetan Mastiff", "Anatolian Shepherd", "Kuvasz", "Briard", "Bouvier des Flandres|Bouvier", "Bedlington Terrier", "Dandie Dinmont Terrier", "Schipperke", "Affenpinscher", "Brussels Griffon|Griffon", "Japanese Chin", "Coton de Tulear", "Lagotto Romagnolo", "Portuguese Water", "Spinone Italiano", "Pharaoh Hound", "Ibizan Hound", "Sloughi", "Azawakh", "Plott Hound", "Coonhound|Redbone Coonhound", "Treeing Walker Coonhound", "Catahoula|Catahoula Leopard", "Kooikerhondje", "Norwegian Elkhound|Elkhound", "Finnish Spitz", "Tosa|Tosa Inu", "Kishu|Kishu Inu", "Kai Ken", "Jindo", "Chinook", "Otterhound", "Clumber Spaniel", "Sussex Spaniel", "Field Spaniel", "Boykin Spaniel", "Nova Scotia Duck Tolling Retriever|Toller", "Flat-Coated Retriever", "Chesapeake Bay Retriever", "Curly-Coated Retriever", "Wirehaired Pointing Griffon", "Bergamasco", "Mudi", "Pumi", "Löwchen", "Cesky Terrier", "Sealyham Terrier", "Skye Terrier", "Glen of Imaal Terrier", "Norfolk Terrier", "Norwich Terrier", "Lakeland Terrier", "Kerry Blue Terrier", "Manchester Terrier", "Rat Terrier", "Parson Russell Terrier", "Border Terrier", "Cairn Terrier", "Silky Terrier", "Kelpie|Australian Kelpie", "Entlebucher", "Appenzeller|Appenzeller Sennenhund", "Greater Swiss Mountain", "Caucasian Shepherd|Ovcharka", "Central Asian Shepherd|Alabai", "Boerboel", "Presa Canario", "Fila Brasileiro", "Neapolitan Mastiff", "Dogue de Bordeaux|French Mastiff", "Shikoku", "Hokkaido", "Thai Ridgeback", "Peruvian Inca Orchid|Peruvian Hairless"],
+        "genius": ["Calupoh", "Telomian", "Norwegian Lundehund|Lundehund", "Mudhol Hound", "Rajapalayam", "Kombai", "Chippiparai", "Karakachan", "Bucovina Shepherd", "Carolina", "Sapsali", "Catalburun", "Kintamani", "Hygen Hound", "Segugio Italiano", "Bracco Italiano", "Drentsche Patrijshond", "Stabyhoun", "Wetterhoun", "Smoushond", "Kromfohrländer", "Volpino Italiano", "Cirneco dell'Etna", "Pachon Navarro", "Tornjak", "Sarplaninac", "Pyrenean Mastiff", "Estrela Mountain|Cão da Serra da Estrela"]
+      }
+    },
+    {
+      "id": "life-cars", "category": "life", "prompt": "Name a car brand",
+      "answers": {
+        "easy": ["Toyota", "Ford", "Honda", "Chevrolet|Chevy", "BMW", "Tesla", "Mercedes-Benz|Mercedes"],
+        "mid": ["Nissan", "Volkswagen|VW", "Audi", "Ferrari", "Lamborghini", "Porsche", "Hyundai", "Kia", "Mazda", "Jeep", "Dodge", "Subaru", "Lexus", "Volvo", "Jaguar", "Fiat", "Bugatti", "Rolls-Royce", "Bentley", "Cadillac", "GMC", "Mitsubishi", "Ram", "Land Rover|Range Rover", "Mini", "Peugeot", "Renault", "Maserati", "Aston Martin", "McLaren", "Buick", "Chrysler", "Lincoln", "Infiniti", "Acura", "SEAT"],
+        "good": ["Alfa Romeo", "Citroën", "Škoda", "Suzuki", "Genesis", "Lotus", "Pagani", "Koenigsegg", "Rivian", "Lucid", "BYD", "Polestar", "Opel", "Vauxhall", "Dacia", "Cupra", "Smart", "Isuzu", "Pontiac", "Saturn", "Hummer", "Plymouth", "Oldsmobile", "Mercury", "Lancia", "Abarth", "Tata", "Mahindra", "Geely", "Chery", "MG", "Daewoo", "Saab", "Holden", "Datsun", "DeLorean", "Scion"],
+        "wonderful": ["Spyker", "Rimac", "Maybach", "Lada", "Proton", "Perodua", "Great Wall|GWM", "Haval", "NIO", "Xpeng", "Li Auto", "JAC", "Changan", "Hongqi", "Morgan", "TVR", "Caterham", "Noble", "Alpine", "DS Automobiles|DS", "Studebaker", "Packard", "Hudson", "Nash", "AMC", "Duesenberg", "Tucker", "Edsel", "Cord", "Auburn", "Fisker", "Karma", "VinFast", "Togg", "Trabant", "Wartburg", "Moskvitch", "Volga", "Tatra", "SsangYong|KG Mobility"],
+        "genius": ["Mastretta", "Inferno|Inferno Automobili", "Vuhl", "DINA", "Borgward", "Facel Vega", "Hispano-Suiza", "Isotta Fraschini", "Panhard", "Simca", "Talbot", "Hillman", "Austin", "Morris", "Triumph", "Sunbeam", "Riley", "Wolseley", "Rover", "Humber", "Austin-Healey", "Jensen", "Bristol", "Gumpert", "Zenvo", "Arash", "Vencer", "Laraki", "Hennessey", "SSC", "Saleen", "Rezvani", "Czinger", "Aptera"]
+      }
+    },
+    {
+      "id": "life-board-games", "category": "life", "prompt": "Name a board game",
+      "answers": {
+        "easy": ["Monopoly", "Chess", "Scrabble", "Checkers|Draughts|Damas", "Clue|Cluedo", "Candy Land|Candyland"],
+        "mid": ["Risk", "Catan|Settlers of Catan", "Sorry!|Sorry", "Trouble", "Battleship", "Connect Four|Connect 4", "Guess Who", "Operation", "Mouse Trap", "The Game of Life|Game of Life|Life", "Snakes and Ladders|Chutes and Ladders", "Backgammon", "Go", "Trivial Pursuit", "Pictionary", "Mancala", "Parcheesi|Ludo|Parchís", "Chinese Checkers|Damas chinas", "Stratego", "Othello|Reversi", "Lotería", "Ticket to Ride", "Pandemic", "Hungry Hungry Hippos", "Boggle"],
+        "good": ["Carcassonne", "Codenames", "Splendor", "Azul", "Dixit", "Wingspan", "Mastermind", "Ouija|Ouija board", "Shogi", "Xiangqi|Chinese chess", "Kingdomino", "Root", "Terraforming Mars", "7 Wonders|Seven Wonders", "King of Tokyo", "Dead of Winter", "Gloomhaven", "Agricola", "Puerto Rico", "Power Grid", "Small World", "Betrayal at House on the Hill|Betrayal", "Cranium", "Blokus", "Sequence", "Rummikub", "Qwirkle", "Labyrinth", "Pay Day|Payday", "Nine Men's Morris|Molino"],
+        "wonderful": ["Senet", "Royal Game of Ur|Game of Ur", "Hnefatafl|Tafl", "Fox and Geese", "Pachisi", "Brass|Brass Birmingham", "Twilight Struggle", "Scythe", "Spirit Island", "Arkham Horror", "Eldritch Horror", "Through the Ages", "Le Havre", "Caylus", "Tigris and Euphrates|Tigris & Euphrates", "El Grande", "Acquire", "Diplomacy", "Axis and Allies|Axis & Allies", "Twilight Imperium", "Cosmic Encounter", "Dune", "Mysterium", "Everdell", "Cascadia", "Quoridor", "Hive", "Onitama", "Santorini", "Tsuro", "Patchwork", "Concordia", "Orleans", "Great Western Trail", "Viticulture", "Ark Nova", "Clank!|Clank", "Mansions of Madness", "War of the Ring", "HeroQuest|Hero Quest", "Talisman", "Fireball Island", "Mall Madness", "Dream Phone", "Perfection"],
+        "genius": ["Patolli", "Mehen", "Alquerque", "Chaturanga", "Shatranj", "Bul", "Puluc", "Bao", "Oware|Awale", "Sungka", "Konane", "Fanorona", "Surakarta", "Halma", "Tablut", "Brandubh", "Pente", "Gomoku", "Hex", "Twixt", "Tak", "Abalone", "YINSH", "Zertz", "Dvonn", "Arimaa"]
+      }
+    },
+    {
+      "id": "life-colors", "category": "life", "prompt": "Name a color",
+      "ignoreWords": ["color", "colour"],
+      "answers": {
+        "easy": ["Red", "Blue", "Green", "Yellow", "Black", "White", "Purple", "Orange", "Pink"],
+        "mid": ["Brown", "Gray|Grey", "Violet", "Turquoise", "Teal", "Magenta", "Cyan", "Beige", "Maroon", "Navy|Navy blue", "Gold", "Silver", "Lavender", "Indigo", "Lime|Lime green", "Cream", "Coral", "Peach", "Tan", "Olive|Olive green", "Burgundy", "Crimson", "Scarlet", "Aqua", "Lilac", "Mint|Mint green", "Sky blue|Light blue", "Fuchsia|Fucsia", "Salmon", "Khaki", "Mustard", "Emerald|Emerald green", "Ruby", "Royal blue", "Hot pink", "Baby blue", "Ivory", "Charcoal"],
+        "good": ["Mauve", "Periwinkle", "Chartreuse", "Ochre|Ocher", "Sienna|Burnt sienna|Raw sienna", "Umber|Burnt umber", "Taupe", "Cerulean", "Azure", "Cobalt|Cobalt blue", "Sapphire", "Amber", "Bronze", "Copper", "Rose", "Ultramarine", "Vermilion|Vermillion", "Carmine", "Plum", "Amethyst", "Jade", "Sage|Sage green", "Forest green", "Mahogany", "Rust", "Terracotta|Terra cotta", "Sepia", "Eggshell", "Off-white", "Champagne", "Seafoam|Seafoam green", "Wine", "Cherry|Cherry red", "Blush", "Apricot", "Tangerine", "Lemon|Lemon yellow", "Canary|Canary yellow", "Neon green", "Hunter green", "Midnight blue", "Steel blue", "Slate|Slate gray", "Ash|Ash gray", "Onyx", "Ebony", "Pearl", "Platinum"],
+        "wonderful": ["Cornflower|Cornflower blue", "Aquamarine", "Mulberry", "Cerise", "Saffron", "Marigold", "Goldenrod", "Ecru", "Alabaster", "Gunmetal", "Pewter", "Prussian blue", "Payne's grey|Payne's gray", "Phthalo|Phthalo blue|Phthalo green", "Persimmon", "Aubergine|Eggplant", "Oxblood", "Claret", "Cardinal|Cardinal red", "Raspberry", "Thistle", "Orchid", "Wisteria", "Celeste", "Lapis|Lapis lazuli", "Tiffany blue", "International Klein Blue|Klein blue|IKB", "Viridian", "Rosa mexicano|Mexican pink"],
+        "genius": ["Isabelline", "Feldgrau", "Zaffre", "Xanadu", "Fulvous", "Falu red", "Coquelicot", "Smaragdine", "Wenge", "Bistre", "Caput mortuum", "Eigengrau", "Sarcoline", "Glaucous", "Mountbatten pink", "Razzmatazz", "Mikado yellow", "Atomic tangerine", "Gamboge", "Celadon", "Cinnabar", "Byzantium", "Puce", "Heliotrope"]
+      }
+    },
+    {
+      "id": "life-rhymes-cat", "category": "life", "prompt": "Name a word that rhymes with \"cat\"",
+      "answers": {
+        "easy": ["Hat", "Bat", "Rat", "Mat", "Sat", "Fat"],
+        "mid": ["Pat", "That", "Flat", "Chat", "Brat", "Splat", "Spat", "Gnat", "Vat", "Tat", "Drat", "Scat", "Slat", "At"],
+        "good": ["Acrobat", "Diplomat", "Thermostat", "Habitat", "Format", "Doormat", "Wombat", "Combat", "Democrat", "Bureaucrat", "Aristocrat", "Copycat", "Tomcat", "Bobcat", "Wildcat", "Laundromat", "Chitchat", "Nonfat", "Hazmat", "Begat"],
+        "wonderful": ["Autocrat", "Technocrat", "Theocrat", "Rheostat", "Hydrostat", "Pussycat", "Polecat", "Muskrat", "Packrat|Pack rat", "Dingbat", "Hellcat", "Alley cat|Alleycat", "Cravat", "Stat", "Caveat"],
+        "genius": ["Ziggurat", "Sprat", "Prat", "Plutocrat", "Kleptocrat", "Heliostat", "Aerostat", "Cryostat", "Photostat", "Pitapat|Pitter-pat", "Ratatat|Rat-a-tat"]
+      }
+    }
+  ]
+}
